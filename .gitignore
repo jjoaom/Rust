@@ -1,0 +1,33 @@
+# Rust
+# Gerado pelo Cargo
+target/
+Cargo.lock
+
+# Arquivos de build
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Arquivos de teste
+*.test
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Arquivos temporários
+*.tmp
+*.bak
+*.log
+
+# Configurações locais
+.env
+.env.local
